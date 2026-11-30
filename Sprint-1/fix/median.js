@@ -9,7 +9,7 @@ function calculateMedian(list) {
   //need to sort first before getting the Median. 
   // Need to make a new array to not mutate the first one. SO I made two arrays: one that filters out only numbers, and one that arranges numbers in ascending order
 
-  if (!Array.isArray(list)) { // adding an ! checks if it is false. Can also do "=false"
+  if (!Array.isArray(list)) { // TO check if the input is an array. adding an ! checks if it is false. Can also do "=false"
     return null
   }
 
