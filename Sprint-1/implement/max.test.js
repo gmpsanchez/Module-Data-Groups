@@ -69,7 +69,7 @@ it("given an array with decimal numbers, returns the largest decimal number", ()
 // Then it should return the max and ignore non-numeric values
 
 it("given an array with non-number values, returns the largest number and ignore non-numeric values", () => {
-    const list = ['hey', 10, 'hi', 60, 10]
+    const list = ['hey', 10, 'hi', 60, 15]
     const largest = findMax(list)
     expect(largest).toEqual(60);
 });
