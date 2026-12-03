@@ -10,6 +10,13 @@ const recipe = {
   ingredients: ["olive oil", "tomatoes", "salt", "pepper"],
 };
 
+output = []
+for (const ingredient of recipe.ingredients) { // The loop variable "ingredient" should represent each individual ingredient.
+  output.push(ingredient) // pushes each ingredient into the output array
+}
+
+const final=output.join("\n"); // \n separates each element into a new line. Join combines all pushed ingredients into one string with the separator \n.
+
 console.log(`${recipe.title} serves ${recipe.serves}
   ingredients:
-${recipe}`);
+${final}`);
