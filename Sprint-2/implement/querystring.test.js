@@ -6,7 +6,23 @@
 const parseQueryString = require("./querystring.js")
 
 test("parses querystring values containing =", () => {
-  expect(parseQueryString("equation=x=y+1")).toEqual({
+  expect(parseQueryString("equation=x=y+1")).toStrictEqual({
     "equation": "x=y+1",
   });
+});
+
+test("given a queryString with no query parameters, returns an empty object", () => {
+    expect(parseQueryString("")).toStrictEqual({})
+  });
+
+test("given a queryString with one pair of query params, returns them in object form", () =>{
+    expect(parseQueryString("fruit=banana")).toEqual({ fruit: "banana" });
+  });
+
+test("given a query string with multiple key-value pairs, returns them in object form",  () => {
+  expect(parseQueryString("sort=lowest&colour=yellow")).toEqual({ sort: "lowest", colour: "yellow" });
+});
+
+test("given a query string ending with &, ignores the resulting empty pair",  () => {
+  expect(parseQueryString("sort=lowest&")).toEqual({ sort: "lowest"});
 });
