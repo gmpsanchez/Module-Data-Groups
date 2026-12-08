@@ -9,7 +9,7 @@ function tally(givenInput) {
     if(count[current]) // if the current item is already a key in your object then...
       count[current]++ // increment the counter for current item
     else // if the current item isn't an item in your object, then...
-      count[current] = 1; // initialize the counter to 1
+      count[current] = 1; // initialize the counter to 1 -- confused with this part
   }
   return count; // return the `count` (modified by the for loop)
 }
