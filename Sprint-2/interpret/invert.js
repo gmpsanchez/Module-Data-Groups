@@ -12,7 +12,7 @@ function invert(obj) {
   for (const [key, value] of Object.entries(obj)) {
     invertedObj[value] = key;
   }
-
+  console.log(invertedObj)
   return invertedObj;
 }
 
