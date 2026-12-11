@@ -1,4 +1,4 @@
-
+let flash
 
 function setAlarm() {
   const alarmInput = document.querySelector("#alarmSet");
@@ -34,6 +34,14 @@ function setAlarm() {
   if (timeRemaining===0){
   clearInterval(timer);
   playAlarm();
+  document.body.style.backgroundColor = "red";
+  // now to the flashing part
+  flash = setInterval(() => {
+    if (document.body.style.backgroundColor==="red"){
+    document.body.style.backgroundColor="yellow"}
+    else
+    document.body.style.backgroundColor="red"
+    },500)
 }
 }, 1000);
 
@@ -59,6 +67,10 @@ function playAlarm() {
 
 function pauseAlarm() {
   audio.pause();
+  clearInterval(flash);
 }
 
 window.onload = setup;
+
+//EDGE CASE TO CONSIDER:
+//if Set Alarm is clicked multiple times
