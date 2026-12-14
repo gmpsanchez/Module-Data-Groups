@@ -18,7 +18,31 @@
 // You don't need to change this function
 function pickFromArray(choices) {
   return choices[Math.floor(Math.random() * choices.length)];
+// 1. Gets a random decimal.
+// 2. Multiplies it by the number of items.
+// 3. Rounds down to a whole number.
+// 4. Uses that number as the array index.
+// 5. Returns the item at that index.
 }
+
+const quoteElement = document.querySelector("#quote");
+const authorElement = document.querySelector("#author");
+// these need to be declared globally because the author/quote
+// need to be selected both on page load and when button is clicked
+
+
+function displayRandomQuote() {
+  const randomQuote = pickFromArray(quotes);
+  quoteElement.innerText = randomQuote.quote;
+  authorElement.innerText = randomQuote.author;
+  // this displays the author and quote from the randomly
+  // chosen quote in pickFromArray function
+}
+
+const newQuote = document.querySelector("#new-quote");
+newQuote.addEventListener("click", () => displayRandomQuote());
+
+
 
 // A list of quotes you can use in your app.
 // DO NOT modify this array, otherwise the tests may break!
@@ -491,3 +515,10 @@ const quotes = [
 ];
 
 // call pickFromArray with the quotes array to check you get a random quote
+
+
+displayRandomQuote() 
+//JavaScript executes statements from top to bottom. We call it after the quotes array is initialized so the function can access the array.
+
+//Remember: Function declaration defines the instructions; 
+// function invocation (()) executes them.
