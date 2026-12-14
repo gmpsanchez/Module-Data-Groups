@@ -11,6 +11,9 @@ const author = {
   alive: true,
 };
 
-for (const value of author) {
+let finalValues = Object.values(author); // source: https://www.geeksforgeeks.org/javascript/how-to-get-all-property-values-of-a-javascript-object-without-knowing-the-keys/
+// Object.values gets all property values without needing the keys
+
+for (const value of finalValues) { // can also use let instead of const
   console.log(value);
 }
