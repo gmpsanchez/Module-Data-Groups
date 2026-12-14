@@ -25,4 +25,8 @@
 2. Ignore the case of the words to find more unique words. e.g. (A === a, Hello === hello)
 
 3. Order the results to find out which word is the most common in the input
+
+
+CHECK 700.TEST.JS TO SPLIT A SENTENCE INTO ARRAYS AND THEN CHECK TALLY.JS TO SEE 
+HOW TO COUNT 
 */
