@@ -16,12 +16,26 @@ E.g. dedupe([1, 2, 1]) target output: [1, 2]
 // Given an empty array
 // When passed to the dedupe function
 // Then it should return an empty array
-test.todo("given an empty array, it returns an empty array");
+it("given an empty array, it returns an empty array", () => {
+    const input = [];
+    const final = dedupe(input)
+    expect(final).toEqual([]);
+});
 
 // Given an array with no duplicates
 // When passed to the dedupe function
 // Then it should return a copy of the original array
+it("given an array with no duplicates, it returns a copy of the original array", () => {
+    const input = ['hello', 'world'];
+    const final = dedupe(input)
+    expect(final).toEqual(['hello', 'world']);
+});
 
 // Given an array with strings or numbers
 // When passed to the dedupe function
 // Then it should remove the duplicate values, preserving the first occurence of each element
+it("given an array with strings or numebers, it should remove the duplicate values, preserving the first occurence of each element", () => {
+    const input = ['hello', 1, 2, 3, 'world', 3, 2, 1, 'hello', 'world'];
+    const final = dedupe(input)
+    expect(final).toEqual(['hello', 1, 2, 3, 'world']);
+});

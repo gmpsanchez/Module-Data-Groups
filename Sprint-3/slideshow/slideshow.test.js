@@ -36,9 +36,11 @@ afterEach(() => {
 describe("Level 1 challenge", () => {
   test("renders the first image with control buttons", () => {
     const images = [
-      "./assets/cute-cat-a.png",
-      "./assets/cute-cat-b.jpg",
-      "./assets/cute-cat-c.jpg",
+  "./assets/Sushi.jpeg",
+  "./assets/Bailey.png",
+    "./assets/Rumi.png",
+  "./assets/Snickers.jpeg",
+    "./assets/Bubby.jpeg",
     ];
     const image = page.window.document.querySelector("#carousel-img");
     const forwardBtn = page.window.document.querySelector("#forward-btn");
@@ -50,9 +52,11 @@ describe("Level 1 challenge", () => {
   });
   test("can move the image forwards once", () => {
     const images = [
-      "./assets/cute-cat-a.png",
-      "./assets/cute-cat-b.jpg",
-      "./assets/cute-cat-c.jpg",
+  "./assets/Sushi.jpeg",
+  "./assets/Bailey.png",
+    "./assets/Rumi.png",
+  "./assets/Snickers.jpeg",
+    "./assets/Bubby.jpeg",
     ];
     const image = page.window.document.querySelector("#carousel-img");
     const forwardBtn = page.window.document.querySelector("#forward-btn");
@@ -66,9 +70,11 @@ describe("Level 1 challenge", () => {
 
   test("can move the image forwards multiple times", () => {
     const images = [
-      "./assets/cute-cat-a.png",
-      "./assets/cute-cat-b.jpg",
-      "./assets/cute-cat-c.jpg",
+  "./assets/Sushi.jpeg",
+  "./assets/Bailey.png",
+    "./assets/Rumi.png",
+  "./assets/Snickers.jpeg",
+    "./assets/Bubby.jpeg",
     ];
     const image = page.window.document.querySelector("#carousel-img");
     const forwardBtn = page.window.document.querySelector("#forward-btn");
