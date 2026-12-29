@@ -9,7 +9,12 @@
 // into smaller functions using the stages above
 
 function calculateMode(list) {
+  const frequency=trackFrequency(list)
+  return highestFrequency(frequency)
+}
   // track frequency of each value
+
+function trackFrequency(list){
   let freqs = new Map();
 
   for (let num of list) {
@@ -17,10 +22,13 @@ function calculateMode(list) {
       continue;
     }
 
-    freqs.set(num, (freqs.get(num) || 0) + 1);
+     freqs.set(num, (freqs.get(num) || 0) + 1);
   }
+  return freqs
+}
 
   // Find the value with the highest frequency
+function highestFrequency(freqs){
   let maxFreq = 0;
   let mode;
   for (let [num, freq] of freqs) {
@@ -32,5 +40,4 @@ function calculateMode(list) {
 
   return maxFreq === 0 ? NaN : mode;
 }
-
 module.exports = calculateMode;

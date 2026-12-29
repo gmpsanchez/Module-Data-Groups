@@ -4,11 +4,13 @@
 // When this till object is passed to totalTill
 // Then it should return the total amount in pounds
 
+
 function totalTill(till) {
   let total = 0;
-
+  
   for (const [coin, quantity] of Object.entries(till)) {
-    total += coin * quantity;
+    let newCoin=coin.substring(0,coin.length-1)
+    total += Number(newCoin) * quantity;
   }
 
   return `£${total / 100}`;
@@ -21,6 +23,7 @@ const till = {
   "20p": 10,
 };
 const totalAmount = totalTill(till);
+console.log(totalAmount)
 
 // a) What is the target output when totalTill is called with the till object
 
